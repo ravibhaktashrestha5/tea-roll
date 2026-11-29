@@ -4,7 +4,9 @@ A browser platformer set across Nepal. Play as Habrey, a red panda tea picker in
 
 ## Play
 
-Open `index.html` through any static web server, for example:
+Play online at https://ravibhaktashrestha5.github.io/tea-roll/
+
+To run it locally, open `index.html` through any static web server, for example:
 
 ```
 python -m http.server 5180
