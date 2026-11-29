@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#7cc95a"/>
+  <rect y="380" width="512" height="132" fill="#7a4f2f"/>
+  <rect y="380" width="512" height="20" fill="#4f9a3a"/>
+  <!-- ears -->
+  <ellipse cx="146" cy="150" rx="62" ry="66" fill="#fff4e6" stroke="#4a1a08" stroke-width="12"/>
+  <ellipse cx="366" cy="150" rx="62" ry="66" fill="#fff4e6" stroke="#4a1a08" stroke-width="12"/>
+  <ellipse cx="146" cy="158" rx="34" ry="38" fill="#8a3412"/>
+  <ellipse cx="366" cy="158" rx="34" ry="38" fill="#8a3412"/>
+  <!-- head -->
+  <ellipse cx="256" cy="270" rx="170" ry="150" fill="#c8501e" stroke="#4a1a08" stroke-width="14"/>
+  <!-- white brows and muzzle -->
+  <ellipse cx="190" cy="205" rx="34" ry="20" fill="#fff4e6"/>
+  <ellipse cx="322" cy="205" rx="34" ry="20" fill="#fff4e6"/>
+  <ellipse cx="256" cy="330" rx="92" ry="62" fill="#fff4e6"/>
+  <!-- tear stripes -->
+  <path d="M196 250 Q186 300 206 336 M316 250 Q326 300 306 336" fill="none" stroke="#8a3412" stroke-width="20" stroke-linecap="round"/>
+  <!-- eyes and nose -->
+  <ellipse cx="196" cy="252" rx="22" ry="25" fill="#2a1610"/>
+  <ellipse cx="316" cy="252" rx="22" ry="25" fill="#2a1610"/>
+  <circle cx="203" cy="244" r="7" fill="#fff"/>
+  <circle cx="323" cy="244" r="7" fill="#fff"/>
+  <ellipse cx="256" cy="306" rx="26" ry="18" fill="#2a1610"/>
+  <path d="M226 342 Q256 360 286 342" fill="none" stroke="#2a1610" stroke-width="8" stroke-linecap="round"/>
+</svg>
