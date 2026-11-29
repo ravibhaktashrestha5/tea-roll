@@ -1,5 +1,5 @@
 // Offline cache for Tea Roll. Bump VERSION when any shell file changes.
-const VERSION = 'tea-roll-v11';
+const VERSION = 'tea-roll-v12';
 const SHELL = ['./', 'index.html', 'game.js?v=11', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
